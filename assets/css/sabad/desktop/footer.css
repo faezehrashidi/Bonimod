@@ -1,0 +1,266 @@
+footer {
+  width: 95%;
+  max-height: 2500px;
+  margin: 0 auto;
+  padding: 24px 24px 64px;
+  display: flex;
+  flex-flow: column wrap;
+  gap: 25px;
+  border-top: 1px solid rgb(221 221 221 / var(--tw-border-opacity, 1));
+}
+footer > div.call {
+  display: none;
+}
+footer > div.service {
+  width: 100%;
+  height: 380px;
+  padding: 40px 0px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr) 2fr;
+  justify-content: center;
+  gap: 15px;
+}
+footer > div.service > div.shop {
+  width: 70%;
+  display: flex;
+  flex-flow: column wrap;
+  justify-content: start;
+  align-items: start;
+  gap: 25px;
+}
+footer > div.service > div.shop > span {
+  width: 100%;
+  font-size: 16px;
+  color: #808080;
+}
+footer > div.service > div.shop > ul {
+  width: 100%;
+  display: flex;
+  flex-flow: column wrap;
+  justify-content: space-between;
+  gap: 15px;
+}
+footer > div.service > div.shop > ul > li {
+  width: 100%;
+}
+footer > div.service > div.shop > ul > li > a {
+  width: 100%;
+  font-size: 12px;
+  color: #101010;
+}
+footer > div.service > div.customer {
+  width: 70%;
+  display: flex;
+  flex-flow: column wrap;
+  justify-content: start;
+  align-items: start;
+  gap: 25px;
+}
+footer > div.service > div.customer > span {
+  width: 100%;
+  font-size: 16px;
+  color: #808080;
+}
+footer > div.service > div.customer > ul {
+  width: 100%;
+  display: flex;
+  flex-flow: column wrap;
+  justify-content: space-between;
+  gap: 15px;
+}
+footer > div.service > div.customer > ul > li {
+  width: 100%;
+}
+footer > div.service > div.customer > ul > li > a {
+  width: 100%;
+  font-size: 12px;
+  color: #101010;
+}
+footer > div.service > div.information {
+  width: 70%;
+  display: flex;
+  flex-flow: column wrap;
+  justify-content: start;
+  align-items: start;
+  gap: 25px;
+}
+footer > div.service > div.information > span {
+  width: 100%;
+  font-size: 16px;
+  color: #808080;
+}
+footer > div.service > div.information > ul {
+  width: 100%;
+  display: flex;
+  flex-flow: column wrap;
+  justify-content: space-between;
+  gap: 15px;
+}
+footer > div.service > div.information > ul > li {
+  width: 100%;
+}
+footer > div.service > div.information > ul > li > a {
+  width: 100%;
+  font-size: 12px;
+  color: #101010;
+}
+footer > div.service > div.voise {
+  width: 100%;
+  display: flex;
+  flex-flow: column wrap;
+  justify-content: start;
+  align-items: start;
+  gap: 10px;
+}
+footer > div.service > div.voise > span.span-voise-one {
+  width: 100%;
+  font-size: 16px;
+  color: #53565a;
+}
+footer > div.service > div.voise > span.span-voise-two {
+  width: 100%;
+  font-size: 12px;
+  color: #53565a;
+}
+footer > div.service > div.voise > div.telephone {
+  width: 100%;
+  margin-top: 15px;
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: start;
+  align-items: center;
+}
+footer > div.service > div.voise > div.telephone > span.span-tel-one {
+  width: 20%;
+  font-size: 14px;
+  color: #53565a;
+}
+footer > div.service > div.voise > div.telephone > span.span-tel-two {
+  width: 40%;
+  font-size: 16px;
+  color: #000000;
+}
+footer > div.service > div.voise > div.payamak {
+  width: 100%;
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: start;
+  align-items: center;
+}
+footer > div.service > div.voise > div.payamak > span.span-sms-one {
+  width: 20%;
+  font-size: 14px;
+  color: #53565a;
+}
+footer > div.service > div.voise > div.payamak > span.span-sms-two {
+  width: 45%;
+  font-size: 16px;
+  color: #000000;
+}
+footer > div.service > div.voise > div.gmail {
+  width: 100%;
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: start;
+  align-items: center;
+}
+footer > div.service > div.voise > div.gmail > span.span-mail-one {
+  width: 18%;
+  font-size: 14px;
+  color: #53565a;
+}
+footer > div.service > div.voise > div.gmail > span.span-mail-two {
+  width: 40%;
+  font-size: 16px;
+  color: #000000;
+}
+footer > div.service > div.app-dow {
+  width: 100%;
+  display: flex;
+  flex-flow: column wrap;
+  justify-content: center;
+  align-items: end;
+  gap: 15px;
+}
+footer > div.service > div.app-dow > img {
+  width: 220px;
+  object-fit: cover;
+}
+footer > div.service > div.app-dow > a:nth-of-type(1) {
+  width: 220px;
+  text-align: center;
+  background: linear-gradient(268deg, #19b16a, #2b8c51);
+  color: #fff;
+  font-size: 14px;
+  padding: 12px 12px;
+  border-radius: 8px;
+}
+footer > div.service > div.app-dow > a:nth-of-type(2) {
+  width: 220px;
+  display: inline-block;
+  text-align: center;
+  border: 1px solid #000;
+  color: #000;
+  font-size: 14px;
+  padding: 12px 12px;
+  border-radius: 8px;
+}
+footer > div.service > div.app-dow > a:nth-of-type(3) {
+  width: 220px;
+  display: inline-block;
+  text-align: center;
+  border: 1px solid #19b16a;
+  color: #19b16a;
+  font-size: 14px;
+  padding: 12px 12px;
+  border-radius: 8px;
+}
+footer > div.service > div.app-dow > div.icon-footer {
+  width: 70%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  justify-content: center;
+  gap: 5px;
+}
+footer > div.service > div.app-dow > div.icon-footer > svg {
+  width: 100%;
+}
+footer > div.bonishop {
+  width: 100%;
+  padding: 30px;
+  border-top: 1px solid rgb(221 221 221 / var(--tw-border-opacity, 1));
+  display: flex;
+  flex-flow: column wrap;
+  justify-items: start;
+  gap: 25px;
+}
+footer > div.bonishop > h2 {
+  width: 100%;
+  font-size: 14px;
+  color: #101010;
+  text-align: start;
+}
+footer > div.bonishop > strong {
+  width: 100%;
+  font-size: 14px;
+  color: #80858c;
+}
+footer > div.bonishop > p {
+  width: 100%;
+  font-size: 14px;
+  color: #80858c;
+}
+footer > div.bonishop > p > span {
+  width: 100%;
+  font-size: 14px;
+  color: #00a75e;
+}
+footer > div.namad {
+  width: 30%;
+  margin: 10px auto;
+  padding: 12px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  justify-items: center;
+  align-items: center;
+}

@@ -1,0 +1,82 @@
+header {
+  display: none;
+}
+header.des {
+  width: 100%;
+  height: 220px;
+  background-color: #fff;
+  padding: 35px 52px;
+  display: flex;
+  flex-flow: column wrap;
+  gap: 20px;
+}
+header.des > div.up {
+  display: none;
+}
+header.des > div.up-des {
+  width: 100%;
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 110px;
+}
+header.des > div.up-des > div.reg {
+  width: 12%;
+  display: flex;
+  flex-flow: row nowrap;
+  justify-items: start;
+  align-items: center;
+  gap: 8px;
+}
+header.des > div.up-des > div.reg > svg {
+  width: 24px;
+  height: 24px;
+}
+header.des > div.up-des > div.reg > a {
+  width: 80%;
+  text-align: center;
+  background: linear-gradient(268deg, #19b16a, #2b8c51);
+  color: #fff;
+  font-size: 16px;
+  padding: 12px 12px;
+  border-radius: 24px;
+}
+header.des > div.up-des > div.search {
+  width: 42%;
+  height: 40px;
+  background-color: #f5f5f7;
+  border-radius: 6px;
+}
+header.des > div.up-des > div.search > svg {
+  width: 5%;
+  height: 100%;
+  padding: 8px 0px;
+}
+header.des > div.up-des > div.logo {
+  width: 11%;
+  padding: 10px;
+}
+header.des > div.up-des > div.logo > img {
+  width: 100%;
+  object-fit: cover;
+}
+header.des > div.nav {
+  width: 100%;
+  overflow: hidden;
+}
+header.des > div.nav > ul {
+  width: 100%;
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: start;
+  gap: 30px;
+}
+header.des > div.nav > ul > li {
+  width: auto;
+}
+header.des > div.nav > ul > li > a {
+  width: 100%;
+  font-size: 14px;
+  color: #000000;
+}

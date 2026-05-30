@@ -1,0 +1,110 @@
+section.bonimag {
+  width: 90%;
+  margin: 50px auto;
+  padding: 0px 20px;
+}
+section.bonimag > div.titr-boni {
+  width: 100%;
+  margin-top: 25px;
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: start;
+  align-items: center;
+  gap: 5px;
+}
+section.bonimag > div.titr-boni > img {
+  width: 24px;
+  height: 24px;
+  object-fit: cover;
+}
+section.bonimag > div.titr-boni > h2 {
+  font-size: 16px;
+  color: #101010;
+}
+section.bonimag > div.photo-boni {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  justify-items: center;
+  gap: 12px;
+}
+section.bonimag > div.photo-boni > div.img-boni {
+  width: 100%;
+  height: 220px;
+  border: 1px solid rgb(170, 169, 169);
+  box-shadow: 10px 10px 5px rgb(170, 169, 169);
+  border-radius: 12px;
+  margin: 10px auto;
+}
+section.bonimag > div.photo-boni > div.img-boni > img {
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+}
+section.bonimag > div.photo-boni > div.img-boni > p {
+  width: 100%;
+  padding: 10px;
+  text-align: center;
+  font-size: 12px;
+  color: #000000;
+}
+section.bonimag > div.photo-boni > div.img-boni-oil {
+  width: 100%;
+  height: 220px;
+  border: 1px solid rgb(170, 169, 169);
+  box-shadow: 10px 10px 5px rgb(170, 169, 169);
+  border-radius: 12px;
+  margin: 10px auto;
+}
+section.bonimag > div.photo-boni > div.img-boni-oil > img {
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+}
+section.bonimag > div.photo-boni > div.img-boni-oil > p {
+  width: 100%;
+  padding: 10px;
+  text-align: center;
+  font-size: 12px;
+  color: #000000;
+}
+section.bonimag > div.photo-boni > div.img-boni-watch {
+  width: 100%;
+  height: 220px;
+  border: 1px solid rgb(170, 169, 169);
+  box-shadow: 10px 10px 5px rgb(170, 169, 169);
+  border-radius: 12px;
+  margin: 10px auto;
+}
+section.bonimag > div.photo-boni > div.img-boni-watch > img {
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+}
+section.bonimag > div.photo-boni > div.img-boni-watch > p {
+  width: 100%;
+  padding: 6px;
+  text-align: center;
+  font-size: 12px;
+  color: #000000;
+}
+section.bonimag > div.photo-boni > div.img-boni-facial {
+  width: 100%;
+  height: 220px;
+  border: 1px solid rgb(170, 169, 169);
+  box-shadow: 10px 10px 5px rgb(170, 169, 169);
+  border-radius: 12px;
+  margin: 10px auto;
+}
+section.bonimag > div.photo-boni > div.img-boni-facial > img {
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+}
+section.bonimag > div.photo-boni > div.img-boni-facial > p {
+  width: 100%;
+  padding: 6px;
+  text-align: center;
+  font-size: 12px;
+  color: #000000;
+}

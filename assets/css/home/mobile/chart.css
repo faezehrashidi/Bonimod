@@ -1,0 +1,63 @@
+section.chart {
+  width: 100%;
+  height: fit-content;
+  background: #fff;
+  margin-top: 30px;
+}
+section.chart > div.head {
+  width: 100%;
+  height: 10%;
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: start;
+  align-items: center;
+  gap: 12px;
+  padding: 0 24px;
+}
+section.chart > div.head > img {
+  width: 24px;
+  height: 24px;
+  object-fit: cover;
+}
+section.chart > div.head > h2 {
+  width: 140px;
+  font-size: 16px;
+  color: #101010;
+}
+section.chart > div.body {
+  width: 100%;
+  margin-top: 15px;
+  padding: 8px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+section.chart > div.body > div > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+}
+section.chart > div.body > div > p {
+  width: 90%;
+  text-align: center;
+  margin-top: 12px;
+  font-size: 14px;
+}
+section.chart > div.body > div:nth-of-type(4) {
+  display: none;
+}
+section.chart > div.body > div:nth-of-type(5) {
+  display: none;
+}
+section.chart > div.body > div:nth-of-type(6) {
+  display: none;
+}
+section.chart > div.body > div:nth-of-type(7) {
+  display: none;
+}
+section.chart > div.body > div:nth-of-type(8) {
+  display: none;
+}

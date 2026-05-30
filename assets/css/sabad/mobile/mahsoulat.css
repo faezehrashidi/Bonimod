@@ -1,0 +1,247 @@
+section.mahsoulat {
+  width: 100%;
+  background-color: rgb(248 248 248);
+  height: fit-content;
+  padding: 12px;
+  padding-bottom: 150px;
+}
+section.mahsoulat > div.takmil {
+  width: 100%;
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: start;
+  align-items: center;
+  gap: 5px;
+}
+section.mahsoulat > div.takmil > svg {
+  width: 24px;
+  height: 24px;
+}
+section.mahsoulat > div.takmil > h2 {
+  font-size: 14px;
+  color: #000000;
+}
+section.mahsoulat > p {
+  padding: 12px;
+  font-size: 12px;
+  color: #6d6e71;
+}
+section.mahsoulat > div.cart {
+  width: 100%;
+  background-color: #fff;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+section.mahsoulat > div.cart > div.spray {
+  width: 100%;
+  margin-top: 20px;
+  border-radius: 12px;
+  display: flex;
+  flex-flow: column nowrap;
+  justify-content: start;
+  align-items: center;
+  gap: 2px;
+}
+section.mahsoulat > div.cart > div.spray > div.pic-spray > img {
+  width: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+section.mahsoulat > div.cart > div.spray > div.pic-spray > div.remain-spray {
+  width: 100%;
+  position: relative;
+}
+section.mahsoulat
+  > div.cart
+  > div.spray
+  > div.pic-spray
+  > div.remain-spray
+  > p {
+  width: 70%;
+  background: rgb(238, 95, 21);
+  font-size: 10px;
+  text-align: center;
+  color: #fff;
+  border-radius: 5px;
+  position: absolute;
+  bottom: 15px;
+  right: 25px;
+}
+section.mahsoulat
+  > div.cart
+  > div.spray
+  > div.pic-spray
+  > div.remain-spray
+  > span {
+  width: 15%;
+  height: 19px;
+  line-height: 20px;
+  background: rgb(238, 95, 21);
+  font-size: 11px;
+  text-align: center;
+  color: #fff;
+  border-radius: 10px;
+  position: absolute;
+  bottom: 165px;
+  left: 10px;
+}
+section.mahsoulat > div.cart > div.spray > div.info-spray {
+  max-width: 100%;
+  padding: 0 4px;
+  display: flex;
+  flex-flow: column nowrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+section.mahsoulat > div.cart > div.spray > div.info-spray > p {
+  padding: 5px 8px;
+  text-align: center;
+  width: 100%;
+  font-size: 12px;
+  color: #101010;
+}
+section.mahsoulat > div.cart > div.spray > div.info-spray > div.price-spray {
+  width: 100%;
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+}
+section.mahsoulat
+  > div.cart
+  > div.spray
+  > div.info-spray
+  > div.price-spray
+  > p {
+  font-size: 12px;
+  color: #101010;
+}
+section.mahsoulat
+  > div.cart
+  > div.spray
+  > div.info-spray
+  > div.price-spray
+  > span {
+  text-decoration: line-through;
+  font-size: 11px;
+  color: #888888;
+}
+
+section.mahsoulat > div.cart > div.sunglasses {
+  width: 100%;
+  margin-top: 20px;
+  border-radius: 12px;
+  display: flex;
+  flex-flow: column nowrap;
+  justify-content: start;
+  align-items: center;
+  gap: 2px;
+}
+section.mahsoulat > div.cart > div.sunglasses > div.pic-sunglasses > img {
+  width: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+section.mahsoulat
+  > div.cart
+  > div.sunglasses
+  > div.pic-sunglasses
+  > div.remain-sunglasses {
+  width: 100%;
+  position: relative;
+}
+section.mahsoulat
+  > div.cart
+  > div.sunglasses
+  > div.pic-sunglasses
+  > div.remain-sunglasses
+  > p {
+  width: 70%;
+  background: rgb(238, 95, 21);
+  font-size: 10px;
+  text-align: center;
+  color: #fff;
+  border-radius: 5px;
+  position: absolute;
+  bottom: 15px;
+  right: 25px;
+}
+section.mahsoulat
+  > div.cart
+  > div.sunglasses
+  > div.pic-sunglasses
+  > div.remain-sunglasses
+  > span {
+  width: 15%;
+  height: 19px;
+  line-height: 20px;
+  background: rgb(238, 95, 21);
+  font-size: 11px;
+  text-align: center;
+  color: #fff;
+  border-radius: 10px;
+  position: absolute;
+  bottom: 165px;
+  left: 10px;
+}
+section.mahsoulat > div.cart > div.sunglasses > div.info-sunglasses {
+  max-width: 100%;
+  padding: 0 4px;
+  display: flex;
+  flex-flow: column nowrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+section.mahsoulat > div.cart > div.sunglasses > div.info-sunglasses > p {
+  padding: 5px 8px;
+  text-align: center;
+  width: 100%;
+  font-size: 12px;
+  color: #101010;
+}
+section.mahsoulat
+  > div.cart
+  > div.sunglasses
+  > div.info-sunglasses
+  > div.price-sunglasses {
+  width: 100%;
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+}
+section.mahsoulat
+  > div.cart
+  > div.sunglasses
+  > div.info-sunglasses
+  > div.price-sunglasses
+  > p {
+  font-size: 12px;
+  color: #101010;
+}
+section.mahsoulat
+  > div.cart
+  > div.sunglasses
+  > div.info-sunglasses
+  > div.price-sunglasses
+  > span {
+  text-decoration: line-through;
+  font-size: 11px;
+  color: #888888;
+}
+section.mahsoulat > div.cart > div.cap {
+  display: none;
+}
+section.mahsoulat > div.cart > div.cream {
+  display: none;
+}
+section.mahsoulat > div.cart > div.rekabi {
+  display: none;
+}

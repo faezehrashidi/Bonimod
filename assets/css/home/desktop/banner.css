@@ -1,0 +1,28 @@
+section.banner {
+  width: 95%;
+  height: 550px;
+  margin: 0 auto;
+}
+section.banner > img.mob {
+  display: none;
+}
+section.banner > img.tablet {
+  display: none;
+}
+section.banner > div.banner-des {
+  width: 100%;
+  padding: 40px;
+  display: flex;
+  flex-flow: row nowrap;
+  gap: 40px;
+}
+section.banner > div.banner-des > img.desone {
+  width: 66%;
+  height: 455px;
+  border-radius: 12px;
+}
+section.banner > div.banner-des > img.destwo {
+  width: 30%;
+  height: 455px;
+  border-radius: 12px;
+}

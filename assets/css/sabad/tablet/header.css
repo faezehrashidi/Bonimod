@@ -1,0 +1,25 @@
+header {
+  width: 100%;
+  height: 55px;
+  background-color: #fff;
+}
+header > div.head-mob {
+  width: 100%;
+  padding: 16px 24px;
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+header > div.head-mob > p {
+  font-size: 14px;
+  color: #000000;
+  margin: 5px auto;
+}
+header > div.head-mob > svg {
+  width: 32px;
+  height: 32px;
+}
+header.des {
+  display: none;
+}
