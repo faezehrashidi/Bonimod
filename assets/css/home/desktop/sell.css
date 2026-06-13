@@ -45,6 +45,7 @@ section.sell > div.mood > div.prudut > div.tishrt {
   justify-content: start;
   align-items: center;
   gap: 2px;
+  position: relative;
 }
 section.sell > div.mood > div.prudut > div.tishrt > div.pic-tshirt > img {
   width: 100%;
@@ -59,7 +60,6 @@ section.sell
   > div.pic-tshirt
   > div.remain-tshirt {
   width: 100%;
-  position: relative;
 }
 section.sell
   > div.mood
@@ -75,8 +75,8 @@ section.sell
   color: #fff;
   border-radius: 5px;
   position: absolute;
-  bottom: 15px;
-  right: 25px;
+  bottom: 25%;
+  right: 20%;
 }
 section.sell
   > div.mood
@@ -94,8 +94,8 @@ section.sell
   color: #fff;
   border-radius: 10px;
   position: absolute;
-  bottom: 165px;
-  left: 10px;
+  bottom: 90%;
+  left: 10%;
 }
 section.sell > div.mood > div.prudut > div.tishrt > div.info-tshirt {
   max-width: 100%;
@@ -156,6 +156,7 @@ section.sell > div.mood > div.prudut > div.sweater {
   justify-content: start;
   align-items: center;
   gap: 2px;
+  position: relative;
 }
 section.sell > div.mood > div.prudut > div.sweater > div.pic-sweater > img {
   width: 100%;
@@ -170,7 +171,6 @@ section.sell
   > div.pic-sweater
   > div.remain-sweater {
   width: 100%;
-  position: relative;
 }
 section.sell
   > div.mood
@@ -186,8 +186,8 @@ section.sell
   color: #fff;
   border-radius: 5px;
   position: absolute;
-  bottom: 15px;
-  right: 25px;
+  bottom: 25%;
+  right: 20%;
 }
 section.sell
   > div.mood
@@ -205,8 +205,8 @@ section.sell
   color: #fff;
   border-radius: 10px;
   position: absolute;
-  bottom: 165px;
-  left: 10px;
+  bottom: 90%;
+  left: 10%;
 }
 section.sell > div.mood > div.prudut > div.sweater > div.info-sweater {
   max-width: 100%;
@@ -216,6 +216,7 @@ section.sell > div.mood > div.prudut > div.sweater > div.info-sweater {
   justify-content: space-between;
   align-items: center;
   gap: 8px;
+  position: relative;
 }
 section.sell > div.mood > div.prudut > div.sweater > div.info-sweater > p {
   padding: 5px 8px;
@@ -267,6 +268,7 @@ section.sell > div.mood > div.prudut > div.set {
   justify-content: start;
   align-items: center;
   gap: 2px;
+  position: relative;
 }
 section.sell > div.mood > div.prudut > div.set > div.pic-set > img {
   width: 100%;
@@ -276,7 +278,6 @@ section.sell > div.mood > div.prudut > div.set > div.pic-set > img {
 
 section.sell > div.mood > div.prudut > div.set > div.pic-set > div.remain-set {
   width: 100%;
-  position: relative;
 }
 section.sell
   > div.mood
@@ -292,8 +293,8 @@ section.sell
   color: #fff;
   border-radius: 5px;
   position: absolute;
-  bottom: 15px;
-  right: 25px;
+  bottom: 25%;
+  right: 20%;
 }
 section.sell
   > div.mood
@@ -311,8 +312,8 @@ section.sell
   color: #fff;
   border-radius: 10px;
   position: absolute;
-  bottom: 165px;
-  left: 10px;
+  bottom: 90%;
+  left: 10%;
 }
 section.sell > div.mood > div.prudut > div.set > div.info-set {
   max-width: 100%;
@@ -368,6 +369,7 @@ section.sell > div.mood > div.prudut > div.women {
   justify-content: start;
   align-items: center;
   gap: 2px;
+  position: relative;
 }
 section.sell > div.mood > div.prudut > div.women > div.pic-women > img {
   width: 100%;
@@ -382,7 +384,6 @@ section.sell
   > div.pic-women
   > div.remain-women {
   width: 100%;
-  position: relative;
 }
 section.sell
   > div.mood
@@ -398,8 +399,8 @@ section.sell
   color: #fff;
   border-radius: 5px;
   position: absolute;
-  bottom: 15px;
-  right: 25px;
+  bottom: 25%;
+  right: 20%;
 }
 section.sell
   > div.mood
@@ -417,8 +418,8 @@ section.sell
   color: #fff;
   border-radius: 10px;
   position: absolute;
-  bottom: 165px;
-  left: 10px;
+  bottom: 90%;
+  left: 10%;
 }
 section.sell > div.mood > div.prudut > div.women > div.info-women {
   max-width: 100%;
@@ -479,6 +480,7 @@ section.sell > div.mood > div.prudut > div.polo {
   justify-content: start;
   align-items: center;
   gap: 2px;
+  position: relative;
 }
 section.sell > div.mood > div.prudut > div.polo > div.pic-polo > img {
   width: 100%;
@@ -493,7 +495,6 @@ section.sell
   > div.pic-polo
   > div.remain-polo {
   width: 100%;
-  position: relative;
 }
 section.sell
   > div.mood
@@ -509,8 +510,8 @@ section.sell
   color: #fff;
   border-radius: 5px;
   position: absolute;
-  bottom: 15px;
-  right: 25px;
+  bottom: 25%;
+  right: 20%;
 }
 section.sell
   > div.mood
@@ -528,8 +529,8 @@ section.sell
   color: #fff;
   border-radius: 10px;
   position: absolute;
-  bottom: 165px;
-  left: 10px;
+  bottom: 90%;
+  left: 10%;
 }
 section.sell > div.mood > div.prudut > div.polo > div.info-polo {
   max-width: 100%;

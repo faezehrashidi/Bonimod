@@ -7,7 +7,7 @@ section.mahsoulat {
 section.mahsoulat > div.takmil {
   width: 100%;
   padding: 5px;
-  margin-right:40px;
+  margin-right: 40px;
   display: flex;
   flex-flow: row nowrap;
   justify-content: start;
@@ -44,6 +44,7 @@ section.mahsoulat > div.cart > div.spray {
   justify-content: space-around;
   align-items: center;
   gap: 2px;
+  position: relative;
 }
 section.mahsoulat > div.cart > div.spray > div.pic-spray {
   width: 100%;
@@ -58,7 +59,6 @@ section.mahsoulat > div.cart > div.spray > div.pic-spray > img {
 
 section.mahsoulat > div.cart > div.spray > div.pic-spray > div.remain-spray {
   width: 100%;
-  position: relative;
 }
 section.mahsoulat
   > div.cart
@@ -73,8 +73,8 @@ section.mahsoulat
   color: #fff;
   border-radius: 5px;
   position: absolute;
-  bottom: 15px;
-  right: 25px;
+  bottom: 20%;
+  right: 15%;
 }
 section.mahsoulat
   > div.cart
@@ -91,8 +91,8 @@ section.mahsoulat
   color: #fff;
   border-radius: 10px;
   position: absolute;
-  bottom: 165px;
-  left: 10px;
+  top: 5%;
+  left: 5%;
 }
 section.mahsoulat > div.cart > div.spray > div.info-spray {
   max-width: 100%;
@@ -146,6 +146,7 @@ section.mahsoulat > div.cart > div.sunglasses {
   justify-content: space-between;
   align-items: center;
   gap: 2px;
+  position: relative;
 }
 section.mahsoulat > div.cart > div.sunglasses > div.pic-sunglasses {
   width: 100%;
@@ -164,7 +165,6 @@ section.mahsoulat
   > div.pic-sunglasses
   > div.remain-sunglasses {
   width: 100%;
-  position: relative;
 }
 section.mahsoulat
   > div.cart
@@ -179,8 +179,8 @@ section.mahsoulat
   color: #fff;
   border-radius: 5px;
   position: absolute;
-  bottom: 15px;
-  right: 25px;
+  bottom: 20%;
+  right: 15%;
 }
 section.mahsoulat
   > div.cart
@@ -197,8 +197,8 @@ section.mahsoulat
   color: #fff;
   border-radius: 10px;
   position: absolute;
-  bottom: 165px;
-  left: 10px;
+  top: 5%;
+  left: 5%;
 }
 section.mahsoulat > div.cart > div.sunglasses > div.info-sunglasses {
   max-width: 100%;
@@ -256,6 +256,7 @@ section.mahsoulat > div.cart > div.cap {
   justify-content: space-between;
   align-items: center;
   gap: 2px;
+  position: relative;
 }
 section.mahsoulat > div.cart > div.cap > div.pic-cap {
   width: 100%;
@@ -271,7 +272,6 @@ section.mahsoulat > div.cart > div.cap > div.pic-cap > img {
 
 section.mahsoulat > div.cart > div.cap > div.pic-cap > div.remain-cap {
   width: 100%;
-  position: relative;
 }
 section.mahsoulat > div.cart > div.cap > div.pic-cap > div.remain-cap > p {
   width: 70%;
@@ -281,8 +281,8 @@ section.mahsoulat > div.cart > div.cap > div.pic-cap > div.remain-cap > p {
   color: #fff;
   border-radius: 5px;
   position: absolute;
-  bottom: 15px;
-  right: 25px;
+  bottom: 20%;
+  right: 15%;
 }
 section.mahsoulat > div.cart > div.cap > div.pic-cap > div.remain-cap > span {
   width: 15%;
@@ -294,8 +294,8 @@ section.mahsoulat > div.cart > div.cap > div.pic-cap > div.remain-cap > span {
   color: #fff;
   border-radius: 10px;
   position: absolute;
-  bottom: 165px;
-  left: 10px;
+  top: 5%;
+  left: 5%;
 }
 section.mahsoulat > div.cart > div.cap > div.info-cap {
   max-width: 100%;
@@ -339,6 +339,7 @@ section.mahsoulat > div.cart > div.cream {
   justify-content: space-between;
   align-items: center;
   gap: 2px;
+  position: relative;
 }
 section.mahsoulat > div.cart > div.cream > div.pic-cream {
   width: 100%;
@@ -353,7 +354,6 @@ section.mahsoulat > div.cart > div.cream > div.pic-cream > img {
 
 section.mahsoulat > div.cart > div.cream > div.pic-cream > div.remain-cream {
   width: 100%;
-  position: relative;
 }
 section.mahsoulat
   > div.cart
@@ -368,8 +368,8 @@ section.mahsoulat
   color: #fff;
   border-radius: 5px;
   position: absolute;
-  bottom: 15px;
-  right: 25px;
+  bottom: 20%;
+  right: 15%;
 }
 section.mahsoulat
   > div.cart
@@ -386,8 +386,8 @@ section.mahsoulat
   color: #fff;
   border-radius: 10px;
   position: absolute;
-  bottom: 165px;
-  left: 10px;
+  top: 5%;
+  left: 5%;
 }
 section.mahsoulat > div.cart > div.cream > div.info-cream {
   max-width: 100%;
@@ -441,6 +441,7 @@ section.mahsoulat > div.cart > div.rekabi {
   justify-content: space-between;
   align-items: center;
   gap: 2px;
+  position: relative;
 }
 section.mahsoulat > div.cart > div.rekabi > div.pic-rekabi {
   width: 100%;
@@ -455,7 +456,6 @@ section.mahsoulat > div.cart > div.rekabi > div.pic-rekabi > img {
 
 section.mahsoulat > div.cart > div.rekabi > div.pic-rekabi > div.remain-rekabi {
   width: 100%;
-  position: relative;
 }
 section.mahsoulat
   > div.cart
@@ -470,8 +470,8 @@ section.mahsoulat
   color: #fff;
   border-radius: 5px;
   position: absolute;
-  bottom: 15px;
-  right: 25px;
+  bottom: 20%;
+  right: 15%;
 }
 section.mahsoulat
   > div.cart
@@ -488,8 +488,8 @@ section.mahsoulat
   color: #fff;
   border-radius: 10px;
   position: absolute;
-  bottom: 165px;
-  left: 10px;
+  top: 5%;
+  left: 5%;
 }
 section.mahsoulat > div.cart > div.rekabi > div.info-rekabi {
   max-width: 100%;

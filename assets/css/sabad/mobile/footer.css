@@ -1,0 +1,232 @@
+footer {
+  width: 100%;
+  max-height: 3600px;
+  background-color: #f5f5f7;
+  margin-top: 30px;
+  padding: 24px 24px 64px;
+  display: flex;
+  flex-flow: column wrap;
+  gap: 25px;
+}
+footer > div.call {
+  width: 98%;
+  height: fit-content;
+  padding: 5px;
+  height: 570px;
+  margin: 0px auto;
+  background-color: #fff;
+  border-radius: 12px;
+}
+footer > div.call > div.icons {
+  width: 100%;
+  padding: 12px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  justify-content: start;
+}
+footer > div.call > div.icons > div {
+  width: 100%;
+  display: flex;
+  flex-flow: column wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+footer > div.call > div.icons > div > img {
+  width: 50%;
+  object-fit: cover;
+}
+footer > div.call > div.icons > div > p {
+  font-size: 12px;
+  text-align: center;
+  color: #53565a;
+}
+footer > div.call > div.app {
+  width: 100%;
+  padding: 12px;
+  border-top: 1px solid #e2e2e2;
+  display: flex;
+  flex-flow: column wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+}
+footer > div.call > div.app > h2 {
+  width: 100%;
+  text-align: start;
+  font-size: 14px;
+  color: #101010;
+}
+footer > div.call > div.app > p {
+  width: 100%;
+  text-align: start;
+  font-size: 12px;
+  color: #53565a;
+}
+footer > div.call > div.app > a {
+  width: 100%;
+  height: 45px;
+  text-align: center;
+  background-image: linear-gradient(
+    268deg,
+    rgb(25, 177, 106),
+    rgb(43, 140, 81)
+  );
+  color: #ffff;
+  font-size: 14px;
+  padding: 10px;
+  margin-top: 8px;
+  border-radius: 8px;
+}
+footer > div.call > div.number {
+  width: 100%;
+  padding: 12px;
+  border-top: 1px solid #e2e2e2;
+  display: flex;
+  flex-flow: column wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+}
+footer > div.call > div.number > div.first {
+  width: 100%;
+  margin: 15px 0px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  justify-content: space-between;
+  gap: 9px;
+}
+footer > div.call > div.number > div.first > h2 {
+  width: 100%;
+  font-size: 13px;
+  text-align: start;
+  color: #101010;
+}
+footer > div.call > div.number > div.first > p {
+  width: 100%;
+  font-size: 12px;
+  text-align: end;
+  color: #101010;
+}
+footer > div.call > div.number > div.first > div.num {
+  width: 100%;
+  margin-top: 15px;
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: start;
+  align-items: center;
+  gap: 5px;
+}
+footer > div.call > div.number > div.first > div.num > svg {
+  width: 20px;
+}
+footer > div.call > div.number > div.first > div.num > p {
+  width: 100%;
+  font-size: 16px;
+  color: #000000;
+}
+footer > div.call > div.number > div.first > a {
+  width: 70%;
+  transform: translateX(-45px);
+  text-align: center;
+  background: #d4f5e0;
+  color: rgb(25 177 106 / var(--tw-text-opacity, 1));
+  font-size: 14px;
+  padding: 5px;
+  margin-top: 15px;
+  border-radius: 24px;
+}
+footer > div.call > div.number > div.sms {
+  width: 100%;
+  padding: 18px;
+  border-top: 1px solid #e2e2e2;
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: start;
+  align-items: center;
+  gap: 5px;
+}
+footer > div.call > div.number > div.sms > svg {
+  width: 20px;
+  object-fit: cover;
+}
+footer > div.call > div.number > div.sms > p {
+  width: 100%;
+  font-size: 16px;
+  color: #101010;
+}
+footer > div.call > div.number > div.mail {
+  width: 100%;
+  padding: 18px;
+  border-top: 1px solid #e2e2e2;
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: start;
+  align-items: center;
+  gap: 5px;
+}
+footer > div.call > div.number > div.mail > svg {
+  width: 20px;
+  object-fit: cover;
+}
+footer > div.call > div.number > div.mail > p {
+  width: 100%;
+  font-size: 16px;
+  color: #101010;
+}
+footer > div.call > div.number > div.social {
+  width: 100%;
+  padding: 12px;
+  border-top: 1px solid #e2e2e2;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  justify-items: center;
+  align-items: center;
+  gap: 5px;
+}
+footer > div.call > div.number > div.social > svg {
+  max-width: 100%;
+}
+footer > div.bonishop {
+  width: 100%;
+  display: flex;
+  flex-flow: column wrap;
+  justify-items: start;
+  gap: 5px;
+}
+footer > div.bonishop > h2 {
+  width: 100%;
+  font-size: 14px;
+  color: #101010;
+  text-align: start;
+}
+footer > div.bonishop > strong {
+  width: 100%;
+  font-size: 12px;
+  color: #6d6e71;
+}
+footer > div.bonishop > p {
+  width: 100%;
+  font-size: 12px;
+  color: #6d6e71;
+}
+footer > div.bonishop > p > span {
+  width: 100%;
+  font-size: 12px;
+  color: #00a75e;
+}
+footer > div.namad {
+  width: 100%;
+  padding: 12px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  justify-items: center;
+  align-items: center;
+  gap: 5px;
+}
+footer > div.call > div.number > div.social > svg {
+  width: 54px;
+}
+footer > div.service {
+  display: none;
+}

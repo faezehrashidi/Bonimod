@@ -48,6 +48,7 @@ section.wonderful > div.taxfif > div.bottom > div.blouse {
   justify-content: start;
   align-items: center;
   gap: 2px;
+  position: relative;
 }
 section.wonderful
   > div.taxfif
@@ -67,7 +68,6 @@ section.wonderful
   > div.pic-blouse
   > div.darsad-blouse {
   width: 100%;
-  position: relative;
 }
 section.wonderful
   > div.taxfif
@@ -87,8 +87,8 @@ section.wonderful
   color: #fff;
   border-radius: 5px;
   position: absolute;
-  bottom: 12px;
-  right: 30px;
+  bottom: 40%;
+  right: 20%;
 }
 section.wonderful
   > div.taxfif
@@ -110,8 +110,8 @@ section.wonderful
   color: #fff;
   border-radius: 10px;
   position: absolute;
-  bottom: 165px;
-  left: 10px;
+  bottom: 90%;
+  left: 10%;
 }
 section.wonderful > div.taxfif > div.bottom > div.blouse > div.info-blouse {
   max-width: 100%;
@@ -173,6 +173,7 @@ section.wonderful > div.taxfif > div.bottom > div.shomiz {
   justify-content: start;
   align-items: center;
   gap: 2px;
+  position: relative;
 }
 section.wonderful
   > div.taxfif
@@ -192,7 +193,6 @@ section.wonderful
   > div.pic-shomiz
   > div.darsad-shomiz {
   width: 100%;
-  position: relative;
 }
 section.wonderful
   > div.taxfif
@@ -212,8 +212,8 @@ section.wonderful
   color: #fff;
   border-radius: 5px;
   position: absolute;
-  bottom: 12px;
-  right: 30px;
+  bottom: 40%;
+  right: 20%;
 }
 section.wonderful
   > div.taxfif
@@ -235,8 +235,8 @@ section.wonderful
   color: #fff;
   border-radius: 10px;
   position: absolute;
-  bottom: 165px;
-  left: 10px;
+  bottom: 90%;
+  left: 10%;
 }
 section.wonderful > div.taxfif > div.bottom > div.shomiz > div.info-shomiz {
   max-width: 100%;
@@ -298,6 +298,7 @@ section.wonderful > div.taxfif > div.bottom > div.kid {
   justify-content: start;
   align-items: center;
   gap: 2px;
+  position: relative;
 }
 section.wonderful > div.taxfif > div.bottom > div.kid > div.pic-kid > img {
   width: 98%;
@@ -312,7 +313,6 @@ section.wonderful
   > div.pic-kid
   > div.darsad-kid {
   width: 100%;
-  position: relative;
 }
 section.wonderful
   > div.taxfif
@@ -332,8 +332,8 @@ section.wonderful
   color: #fff;
   border-radius: 5px;
   position: absolute;
-  bottom: 12px;
-  right: 30px;
+  bottom: 40%;
+  right: 20%;
 }
 section.wonderful
   > div.taxfif
@@ -355,8 +355,8 @@ section.wonderful
   color: #fff;
   border-radius: 10px;
   position: absolute;
-  bottom: 165px;
-  left: 10px;
+  bottom: 90%;
+  left: 10%;
 }
 section.wonderful > div.taxfif > div.bottom > div.kid > div.info-kid {
   max-width: 100%;
@@ -418,6 +418,7 @@ section.wonderful > div.taxfif > div.bottom > div.kot {
   justify-content: start;
   align-items: center;
   gap: 2px;
+  position: relative;
 }
 section.wonderful > div.taxfif > div.bottom > div.kot > div.pic-kot > img {
   width: 98%;
@@ -432,7 +433,6 @@ section.wonderful
   > div.pic-kot
   > div.darsad-kot {
   width: 100%;
-  position: relative;
 }
 section.wonderful
   > div.taxfif
@@ -452,8 +452,8 @@ section.wonderful
   color: #fff;
   border-radius: 5px;
   position: absolute;
-  bottom: 12px;
-  right: 30px;
+  bottom: 40%;
+  right: 20%;
 }
 section.wonderful
   > div.taxfif
@@ -475,8 +475,8 @@ section.wonderful
   color: #fff;
   border-radius: 10px;
   position: absolute;
-  bottom: 165px;
-  left: 10px;
+  bottom: 90%;
+  left: 10%;
 }
 section.wonderful > div.taxfif > div.bottom > div.kot > div.info-kot {
   max-width: 100%;

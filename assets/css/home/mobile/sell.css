@@ -44,6 +44,7 @@ section.sell > div.mood > div.prudut > div.tishrt {
   justify-content: start;
   align-items: center;
   gap: 2px;
+  position: relative;
 }
 section.sell > div.mood > div.prudut > div.tishrt > div.pic-tshirt > img {
   width: 100%;
@@ -58,7 +59,6 @@ section.sell
   > div.pic-tshirt
   > div.remain-tshirt {
   width: 100%;
-  position: relative;
 }
 section.sell
   > div.mood
@@ -74,8 +74,8 @@ section.sell
   color: #fff;
   border-radius: 5px;
   position: absolute;
-  bottom: 15px;
-  right: 25px;
+  bottom: 35%;
+  right: 20%;
 }
 section.sell
   > div.mood
@@ -93,8 +93,8 @@ section.sell
   color: #fff;
   border-radius: 10px;
   position: absolute;
-  bottom: 165px;
-  left: 10px;
+  bottom: 90%;
+  left: 10%;
 }
 section.sell > div.mood > div.prudut > div.tishrt > div.info-tshirt {
   max-width: 100%;
@@ -155,6 +155,7 @@ section.sell > div.mood > div.prudut > div.sweater {
   justify-content: start;
   align-items: center;
   gap: 2px;
+  position: relative;
 }
 section.sell > div.mood > div.prudut > div.sweater > div.pic-sweater > img {
   width: 100%;
@@ -169,7 +170,6 @@ section.sell
   > div.pic-sweater
   > div.remain-sweater {
   width: 100%;
-  position: relative;
 }
 section.sell
   > div.mood
@@ -185,8 +185,8 @@ section.sell
   color: #fff;
   border-radius: 5px;
   position: absolute;
-  bottom: 15px;
-  right: 25px;
+  bottom: 35%;
+  right: 20%;
 }
 section.sell
   > div.mood
@@ -204,8 +204,8 @@ section.sell
   color: #fff;
   border-radius: 10px;
   position: absolute;
-  bottom: 165px;
-  left: 10px;
+  bottom: 90%;
+  left: 10%;
 }
 section.sell > div.mood > div.prudut > div.sweater > div.info-sweater {
   max-width: 100%;

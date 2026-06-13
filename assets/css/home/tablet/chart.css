@@ -41,10 +41,13 @@ section.chart > div.body > div > img {
   border-radius: 12px;
 }
 section.chart > div.body > div > p {
-  width: 90%;
+  width: 100%;
   text-align: center;
   margin-top: 12px;
   font-size: 14px;
+}
+section.chart > div.body > div:nth-of-type(3) > p {
+  font-size: 13px;
 }
 section.chart > div.body > div:nth-of-type(6) {
   display: none;
